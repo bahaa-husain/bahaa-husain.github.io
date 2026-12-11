@@ -100,6 +100,7 @@ nav .btn{min-height:40px;padding:0 16px}
 #projects h2{color:var(--bg)}
 .pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .proj{background:color-mix(in srgb,var(--bg) 7%,var(--ink));border-radius:22px;padding:30px;display:flex;flex-direction:column;gap:12px}
+.proj:last-child:nth-child(even){grid-column:1/-1}
 .proj.lead{grid-column:1/-1;background:var(--g);color:#fff}
 .proj .yr{font-size:14px;opacity:.7}
 .proj h3{font-size:clamp(24px,3vw,32px)}
@@ -140,7 +141,7 @@ nav .btn{min-height:40px;padding:0 16px}
 <section id="education"><div class="w">
   <h2>Education &amp; more</h2>
   <div class="ed">
-    <div><h4>Education</h4><h3>Bachelor's in Information Technology Engineering</h3><p>Artificial Intelligence specialization</p><p>Arab International University, Syria · 2023 – 2028 (in progress)</p></div>
+    <div><h4>Education</h4><h3>Bachelor's in Information Technology Engineering</h3><p>Artificial Intelligence specialization</p><p>Arab International University, Syria · 2023 – 2028 (expected)</p></div>
     <div><h4>Certifications</h4><ul id="certs"></ul></div>
     <div><h4>Community and languages</h4><ul><li>Participant — Startup Weekend Syria<small>Daraa, Syria · April 2026</small></li><li>Team Leader, data collection — Web Summit Qatar<small>Doha, Qatar · February 2026</small></li><li>Arabic (native), English (excellent)</li></ul></div>
   </div>
@@ -172,7 +173,7 @@ footer{padding:28px 0;font-size:14px;color:var(--soft)}
 <script>
 {
 const jobs=[
- {big:1,t:'IT & Sports Technology Expert',o:'BORNAN Sports Technology',w:'2026',p:'Qatar / Aichi-Nagoya, Japan',b:['Supported competition technology for 2 sports across 3 venues at the 20th Asian Games Aichi-Nagoya 2026, covering registration and scoring data for 400–500 athletes.','Operated, configured and tested the competition management and registration system in production.','Diagnosed and fixed real-time web application issues, including TypeScript-based components and system connections, under live-event time pressure.','Ran system validation and connectivity checks before and during competition, coordinating with technical teams to restore services quickly.']},
+ {big:1,t:'IT & Sports Technology Expert',o:'BORNAN Sports Technology',w:'Aug 2026 – Nov 2026',p:'Qatar / Aichi-Nagoya, Japan',b:['Supported competition technology for 2 sports across 3 venues at the 20th Asian Games Aichi-Nagoya 2026, covering registration and scoring data for 400–500 athletes.','Operated, configured and tested the competition management and registration system in production.','Diagnosed and fixed real-time web application issues, including TypeScript-based components and system connections, under live-event time pressure.','Ran system validation and connectivity checks before and during competition, coordinating with technical teams to restore services quickly.']},
  {t:'AI Developer Intern',o:'Tamkeen',w:'Oct 2025 – Feb 2026',p:'Damascus, Syria',b:['Built machine learning, deep learning and generative AI workflows in Python, from preprocessing and training to evaluation and inference.','Trained and fine-tuned classification and prediction models with scikit-learn and TensorFlow.','Served model predictions to frontends and external services through Flask and FastAPI REST APIs.']},
  {t:'Technical Operations Supervisor',o:'Al-Jaish Club, Syrian Football League',w:'Jan 2024 – Jul 2024',p:'Damascus, Syria',b:['Supervised match-day technical operations and structured collection of player and match statistics.','Resolved on-site hardware, software and network issues during live matches.']}
 ];
